@@ -150,15 +150,6 @@ a:focus-visible {
   font-weight: 650;
 }
 
-.experience-note {
-  margin: 20px 0 0 !important;
-  padding: 16px 18px;
-  color: #3c4650;
-  background: #f7f8fa;
-  border: 1px solid #e8ebef;
-  border-radius: 9px;
-}
-
 .section-heading {
   display: flex;
   gap: 24px;

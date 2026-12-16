@@ -6,7 +6,7 @@
     <meta name="author" content="Seonsoo Kim">
     <meta
       name="description"
-      content="Seonsoo Kim is a robotics researcher studying representation and context for robot learning."
+      content="Seonsoo Kim studies representations and inductive biases for robot learning, with a focus on how robots use physical information to guide their actions."
     >
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -24,21 +24,21 @@
             <h1 class="name">Seonsoo Kim</h1>
 
             <p class="intro">
-              I'm a researcher at the AI Center of the
-              <a href="https://www.add.re.kr/eps/" target="_blank" rel="noopener">Agency for Defense Development (ADD)</a>
-              in South Korea. I completed my undergraduate studies at the
-              <a href="https://www.gist.ac.kr/en/main.html/" target="_blank" rel="noopener">Gwangju Institute of Science and Technology (GIST)</a>
-              with the highest GPA (1st/97).
+              I'm a Research Officer at the Defense AI Center of South Korea's
+              <a href="https://www.add.re.kr/eps/" target="_blank" rel="noopener">Agency for Defense Development (ADD)</a>.
+              I earned my B.S. in Mechanical Engineering at the
+              <a href="https://www.gist.ac.kr/en/main.html/" target="_blank" rel="noopener">Gwangju Institute of Science and Technology (GIST)</a>,
+              graduating first in my class (1/97).
             </p>
 
             <p class="phd-note">
-              I am preparing for a PhD in Robotics and AI starting in Fall 2027 after my military service.
+              I plan to start a PhD in robotics and AI in Fall 2027 after completing my military service.
             </p>
 
             <nav class="meta-links" aria-label="Profile links">
               <a href="mailto:sunsoo3165@gmail.com">Email</a>
               <span aria-hidden="true">·</span>
-              <a href="data/CV_seonsooKim.pdf" target="_blank" rel="noopener">CV</a>
+              <a href="data/CV_seonsooKim.pdf?v=20261207" target="_blank" rel="noopener">CV</a>
               <span aria-hidden="true">·</span>
               <a
                 href="https://scholar.google.co.kr/citations?user=Q6VI0egAAAAJ&amp;hl=ko"
@@ -61,28 +61,8 @@
           <h2>Research Interests</h2>
 
           <p>
-            My research interests lie in <strong>representation and context for robot learning</strong>. I study what
-            information robots need, how that information should be represented, and why particular representations make
-            robot learning more effective.
-          </p>
-          <p>
-            My recent work explores these questions from two perspectives: disentangling task context, such as terrain and
-            robot-specific properties, and structuring temporal context for sequential prediction. In the latter, I study how
-            predictions can better reflect sequential dependencies while remaining revisable across the horizon, allowing
-            earlier and later predictions to influence and correct one another in a more human-like iterative manner.
-          </p>
-          <p>
-            Going forward, I want to develop robot learning methods that can identify, represent, and effectively use the right
-            context for each task. I am particularly interested in in-context learning, discovering useful representations and
-            inductive structures, and designing learning mechanisms that enable efficient adaptation and generalization. At the
-            same time, I want to better understand why particular contexts and representations are effective, and connect these
-            empirical successes to more principled and mathematically grounded explanations.
-          </p>
-          <p class="experience-note">
-            I have experience across diverse robotic domains, including quadruped locomotion and policy learning, robotic
-            manipulation, autonomous navigation, null-space control, and autonomous driving. Working across these different
-            systems has shaped my interest in finding representations and learning principles that remain useful across
-            different embodiments, tasks, and environments.
+            I study <strong>representations and inductive biases for robot learning</strong>. I want to help robots
+            avoid shortcuts by learning which physical properties matter for each task.
           </p>
         </section>
 
@@ -127,8 +107,8 @@
                   <a href="https://arxiv.org/abs/2607.19919" target="_blank" rel="noopener">arXiv</a>
                 </div>
                 <p class="pub-description">
-                  Revisable denoising for robotic sequential prediction through structured re-noising and cross-horizon
-                  refinement.
+                  Diffusion ReRoll adds noise back to selected parts of a predicted sequence so the model can revise
+                  earlier steps in light of later ones.
                 </p>
               </div>
             </article>
@@ -166,7 +146,8 @@
                   <a href="https://www.youtube.com/watch?v=uHPdh32uIW8" target="_blank" rel="noopener">Video</a>
                 </div>
                 <p class="pub-description">
-                  Disentangling task features with meta-learning for robust and generalizable task understanding.
+                  DMCM learns separate representations of robot dynamics and terrain. Combining 20 seconds of walking
+                  on flat ground with simulated terrain data let a quadruped climb real stairs.
                 </p>
               </div>
             </article>
